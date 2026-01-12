@@ -38,7 +38,7 @@ uv run --with pyspark==4.1.1 spark-submit \
     job.py
 ```
 
-![alt text](image.png)
+![alt text](data.png)
 
 ### 2. Run Job via EMR Serverless (LocalStack)
 
