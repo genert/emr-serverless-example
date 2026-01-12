@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  localstack:
+    image: localstack/localstack:latest
+    container_name: "${LOCALSTACK_DOCKER_NAME-emr-serverless-example}"
+    ports:
+      - 4566:4566
+    environment:
+      - SERVICES=s3,emr-serverless
+      - GATEWAY_LISTEN=0.0.0.0:4566
+    volumes:
+      - "./init.py:/etc/localstack/init/ready.d/init.py"
